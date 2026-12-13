@@ -1,0 +1,25 @@
+{
+  "id": "./ember-live.html",
+  "name": "Ember · BTC & Gold Market Pulse",
+  "short_name": "Ember",
+  "description": "Daily bias, key levels and news outcomes for BTCUSD and XAUUSD.",
+  "lang": "en",
+  "start_url": "./ember-live.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#fbf3e8",
+  "theme_color": "#fbf3e8",
+  "categories": ["finance", "business"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "News Radar", "url": "./ember-live.html#news", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Predictions", "url": "./ember-live.html#predictions", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Backtest", "url": "./ember-live.html#backtest", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}
